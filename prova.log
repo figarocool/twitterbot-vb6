@@ -1,0 +1,7 @@
+Riga 31: la classe MSWinsockLib.Winsock del controllo objregistrati non era una classe di controllo caricata.
+Riga 38: la classe MSWinsockLib.Winsock del controllo ObjContenuti non era una classe di controllo caricata.
+Riga 54: la classe MSWinsockLib.Winsock del controllo ObjAmici non era una classe di controllo caricata.
+Riga 67: la classe MSWinsockLib.Winsock del controllo ObjLogin non era una classe di controllo caricata.
+Riga 301: la classe MSWinsockLib.Winsock del controllo InserAmico non era una classe di controllo caricata.
+Riga 308: la classe MSWinsockLib.Winsock del controllo AddAmici non era una classe di controllo caricata.
+Riga 315: la classe MSWinsockLib.Winsock del controllo ObjListaHome non era una classe di controllo caricata.
